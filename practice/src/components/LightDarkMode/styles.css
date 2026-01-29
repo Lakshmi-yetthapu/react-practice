@@ -1,0 +1,41 @@
+.dark-container{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.light-container{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.dark-heading{
+    color: white;
+    font-size: 40px;
+}
+
+.light-heading{
+    color: black;
+    font-size: 40px;
+}
+
+.dark-button{
+    background-color: white;
+    color: black;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.light-button{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+}

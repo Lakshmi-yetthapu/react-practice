@@ -1,0 +1,26 @@
+.main-container{
+    background-color: #1e293b;
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.heading{
+    color: #f0bb03;
+    font-size: 80px;
+    font-family: "Bree Serif";
+    font-weight: 1000;
+}
+
+.para{
+    color: white;
+    font-family: "Bree Serif";
+    font-size: 40px;
+}
+.button{
+    color: black;
+    background-color: white;
+    padding: 10px;
+    border-radius: 20px;
+}
